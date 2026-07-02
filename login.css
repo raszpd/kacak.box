@@ -1,0 +1,358 @@
+/*=========================
+RESET
+=========================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#eef3d8;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+}
+
+/*=========================
+CONTAINER
+=========================*/
+
+.container{
+    width:1300px;
+    max-width:100%;
+    height:760px;
+    display:flex;
+    background:#fff;
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 20px 50px rgba(0,0,0,.18);
+}
+
+/*=========================
+LEFT
+=========================*/
+
+.left{
+    width:45%;
+    background:#fff;
+    padding:60px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    position:relative;
+}
+
+.wifi{
+    width:65px;
+    height:65px;
+    border-radius:50%;
+    background:#0f8a83;
+    color:#fff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:30px;
+    margin-bottom:40px;
+}
+
+.left h1{
+    font-size:56px;
+    line-height:65px;
+    color:#214a43;
+    margin-bottom:18px;
+}
+
+.left h1 span{
+    color:#0f8a83;
+}
+
+.left p{
+    color:#666;
+    line-height:28px;
+    margin-bottom:35px;
+}
+
+/*=========================
+TAB
+=========================*/
+
+.tab{
+    width:320px;
+    height:55px;
+    background:#efefef;
+    border-radius:12px;
+    overflow:hidden;
+    display:flex;
+    margin-bottom:25px;
+}
+
+.tab button{
+    width:50%;
+    border:none;
+    background:transparent;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.tab button.active{
+    background:#d8ef32;
+    font-weight:600;
+}
+
+.left small{
+    color:#888;
+    margin-bottom:25px;
+}
+
+/*=========================
+FORM
+=========================*/
+
+.form-group{
+    margin-bottom:25px;
+}
+
+.form-group label{
+    display:block;
+    font-size:15px;
+    font-weight:500;
+    color:#333;
+    margin-bottom:10px;
+}
+
+.form-group input{
+    width:100%;
+    border:none;
+    border-bottom:2px solid #0f8a83;
+    padding:12px 5px;
+    font-size:15px;
+    outline:none;
+    transition:.3s;
+}
+
+.form-group input:focus{
+    border-color:#d8ef32;
+}
+
+.login-btn{
+    width:230px;
+    height:65px;
+    border:none;
+    background:#d8ef32;
+    color:#222;
+    font-size:20px;
+    font-weight:600;
+    border-radius:18px;
+    cursor:pointer;
+    transition:.3s;
+    margin-top:15px;
+}
+
+.login-btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+/*=========================
+RIGHT
+=========================*/
+
+.right{
+    width:55%;
+    position:relative;
+    overflow:hidden;
+    background:#000;
+}
+
+.right img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.right::before{
+    content:'';
+    position:absolute;
+    inset:0;
+    background:linear-gradient(
+        rgba(0,0,0,.15),
+        rgba(0,0,0,.45)
+    );
+    z-index:1;
+}
+
+/*=========================
+NAVBAR
+=========================*/
+
+.right nav{
+    position:absolute;
+    top:35px;
+    right:50px;
+    z-index:2;
+    display:flex;
+    gap:35px;
+}
+
+.right nav a{
+    text-decoration:none;
+    color:white;
+    font-size:15px;
+    font-weight:500;
+    transition:.3s;
+}
+
+.right nav a:hover,
+.right nav a.active{
+    color:#d8ef32;
+}
+
+/*=========================
+LOGO
+=========================*/
+
+.logo{
+    position:absolute;
+    left:50px;
+    top:40px;
+    z-index:2;
+    color:white;
+}
+
+.logo h2{
+    font-size:34px;
+    font-weight:700;
+    letter-spacing:1px;
+}
+
+.logo span{
+    display:block;
+    font-size:13px;
+    letter-spacing:7px;
+    margin-top:5px;
+}
+
+/*=========================
+DOT SLIDER
+=========================*/
+
+.dots{
+    position:absolute;
+    left:50%;
+    bottom:35px;
+    transform:translateX(-50%);
+    display:flex;
+    gap:12px;
+    z-index:2;
+}
+
+.dots span{
+    width:12px;
+    height:12px;
+    border-radius:50%;
+    background:rgba(255,255,255,.4);
+}
+
+.dots span.active{
+    width:35px;
+    border-radius:20px;
+    background:#d8ef32;
+}
+
+/*=========================
+RESPONSIVE
+=========================*/
+
+@media(max-width:1000px){
+
+.container{
+    flex-direction:column;
+    height:auto;
+}
+
+.left{
+    width:100%;
+    padding:40px 30px;
+}
+
+.right{
+    width:100%;
+    height:400px;
+}
+
+.right nav{
+    right:20px;
+    top:20px;
+    gap:20px;
+}
+
+.logo{
+    left:20px;
+    top:20px;
+}
+
+.left h1{
+    font-size:42px;
+    line-height:52px;
+}
+
+.tab{
+    width:100%;
+}
+
+.login-btn{
+    width:100%;
+}
+
+}
+
+@media(max-width:600px){
+
+body{
+    padding:15px;
+}
+
+.container{
+    border-radius:18px;
+}
+
+.left{
+    padding:30px 20px;
+}
+
+.left h1{
+    font-size:34px;
+    line-height:42px;
+}
+
+.wifi{
+    width:55px;
+    height:55px;
+    font-size:24px;
+}
+
+.right{
+    height:260px;
+}
+
+.right nav{
+    display:none;
+}
+
+.logo h2{
+    font-size:24px;
+}
+
+.logo span{
+    letter-spacing:3px;
+}
+
+}
+
+}
